@@ -1,0 +1,661 @@
+Medicine_ID,Sale_Month,Medicine_Name,Monthly_Demand,Missing_Demand
+MED014,2025-01,Pantoprazole 40mg,6.0,False
+MED014,2025-02,Pantoprazole 40mg,3.0,False
+MED014,2025-03,Pantoprazole 40mg,7.0,False
+MED014,2025-04,Pantoprazole 40mg,15.0,False
+MED014,2025-05,Pantoprazole 40mg,6.0,False
+MED014,2025-06,Pantoprazole 40mg,8.0,False
+MED014,2025-07,Pantoprazole 40mg,12.0,False
+MED014,2025-08,Pantoprazole 40mg,20.0,False
+MED014,2025-09,Pantoprazole 40mg,7.0,False
+MED014,2025-10,Pantoprazole 40mg,13.0,False
+MED014,2025-11,Pantoprazole 40mg,12.0,False
+MED014,2025-12,Pantoprazole 40mg,5.0,False
+MED014,2026-01,Pantoprazole 40mg,2.0,False
+MED014,2026-02,Pantoprazole 40mg,18.0,False
+MED014,2026-03,Pantoprazole 40mg,8.0,False
+MED014,2026-04,Pantoprazole 40mg,2.0,False
+MED014,2026-05,Pantoprazole 40mg,11.0,False
+MED014,2026-06,Pantoprazole 40mg,3.0,False
+MED014,2026-07,Pantoprazole 40mg,38.0,False
+MED014,2026-08,Pantoprazole 40mg,5.0,False
+MED014,2026-09,Pantoprazole 40mg,21.0,False
+MED014,2026-10,Pantoprazole 40mg,10.0,False
+MED020,2025-01,Mupirocin Ointment,10.0,False
+MED020,2025-02,Mupirocin Ointment,6.0,False
+MED020,2025-03,Mupirocin Ointment,5.0,False
+MED020,2025-04,Mupirocin Ointment,3.0,False
+MED020,2025-05,Mupirocin Ointment,12.0,False
+MED020,2025-06,Mupirocin Ointment,2.0,False
+MED020,2025-07,Mupirocin Ointment,10.0,False
+MED020,2025-08,Mupirocin Ointment,6.0,False
+MED020,2025-09,Mupirocin Ointment,14.0,False
+MED020,2025-10,Mupirocin Ointment,,True
+MED020,2025-11,Mupirocin Ointment,6.0,False
+MED020,2025-12,Mupirocin Ointment,2.0,False
+MED020,2026-01,Mupirocin Ointment,9.0,False
+MED020,2026-02,Mupirocin Ointment,11.0,False
+MED020,2026-03,Mupirocin Ointment,10.0,False
+MED020,2026-04,Mupirocin Ointment,12.0,False
+MED020,2026-05,Mupirocin Ointment,14.0,False
+MED020,2026-06,Mupirocin Ointment,13.0,False
+MED020,2026-07,Mupirocin Ointment,7.0,False
+MED020,2026-08,Mupirocin Ointment,3.0,False
+MED020,2026-09,Mupirocin Ointment,13.0,False
+MED020,2026-10,Mupirocin Ointment,17.0,False
+MED005,2025-01,Azithromycin 500mg,12.0,False
+MED005,2025-02,Azithromycin 500mg,,True
+MED005,2025-03,Azithromycin 500mg,22.0,False
+MED005,2025-04,Azithromycin 500mg,6.0,False
+MED005,2025-05,Azithromycin 500mg,3.0,False
+MED005,2025-06,Azithromycin 500mg,2.0,False
+MED005,2025-07,Azithromycin 500mg,3.0,False
+MED005,2025-08,Azithromycin 500mg,13.0,False
+MED005,2025-09,Azithromycin 500mg,7.0,False
+MED005,2025-10,Azithromycin 500mg,8.0,False
+MED005,2025-11,Azithromycin 500mg,6.0,False
+MED005,2025-12,Azithromycin 500mg,19.0,False
+MED005,2026-01,Azithromycin 500mg,7.0,False
+MED005,2026-02,Azithromycin 500mg,,True
+MED005,2026-03,Azithromycin 500mg,6.0,False
+MED005,2026-04,Azithromycin 500mg,5.0,False
+MED005,2026-05,Azithromycin 500mg,,True
+MED005,2026-06,Azithromycin 500mg,15.0,False
+MED005,2026-07,Azithromycin 500mg,16.0,False
+MED005,2026-08,Azithromycin 500mg,10.0,False
+MED005,2026-09,Azithromycin 500mg,4.0,False
+MED005,2026-10,Azithromycin 500mg,9.0,False
+MED001,2025-01,Paracetamol 500mg,12.0,False
+MED001,2025-02,Paracetamol 500mg,4.0,False
+MED001,2025-03,Paracetamol 500mg,8.0,False
+MED001,2025-04,Paracetamol 500mg,10.0,False
+MED001,2025-05,Paracetamol 500mg,,True
+MED001,2025-06,Paracetamol 500mg,3.0,False
+MED001,2025-07,Paracetamol 500mg,3.0,False
+MED001,2025-08,Paracetamol 500mg,4.0,False
+MED001,2025-09,Paracetamol 500mg,4.0,False
+MED001,2025-10,Paracetamol 500mg,11.0,False
+MED001,2025-11,Paracetamol 500mg,7.0,False
+MED001,2025-12,Paracetamol 500mg,13.0,False
+MED001,2026-01,Paracetamol 500mg,12.0,False
+MED001,2026-02,Paracetamol 500mg,13.0,False
+MED001,2026-03,Paracetamol 500mg,6.0,False
+MED001,2026-04,Paracetamol 500mg,,True
+MED001,2026-05,Paracetamol 500mg,6.0,False
+MED001,2026-06,Paracetamol 500mg,8.0,False
+MED001,2026-07,Paracetamol 500mg,5.0,False
+MED001,2026-08,Paracetamol 500mg,5.0,False
+MED001,2026-09,Paracetamol 500mg,,True
+MED001,2026-10,Paracetamol 500mg,8.0,False
+MED025,2025-01,Multivitamin Tablets,4.0,False
+MED025,2025-02,Multivitamin Tablets,6.0,False
+MED025,2025-03,Multivitamin Tablets,2.0,False
+MED025,2025-04,Multivitamin Tablets,6.0,False
+MED025,2025-05,Multivitamin Tablets,6.0,False
+MED025,2025-06,Multivitamin Tablets,1.0,False
+MED025,2025-07,Multivitamin Tablets,1.0,False
+MED025,2025-08,Multivitamin Tablets,13.0,False
+MED025,2025-09,Multivitamin Tablets,,True
+MED025,2025-10,Multivitamin Tablets,21.0,False
+MED025,2025-11,Multivitamin Tablets,,True
+MED025,2025-12,Multivitamin Tablets,13.0,False
+MED025,2026-01,Multivitamin Tablets,6.0,False
+MED025,2026-02,Multivitamin Tablets,2.0,False
+MED025,2026-03,Multivitamin Tablets,16.0,False
+MED025,2026-04,Multivitamin Tablets,11.0,False
+MED025,2026-05,Multivitamin Tablets,15.0,False
+MED025,2026-06,Multivitamin Tablets,24.0,False
+MED025,2026-07,Multivitamin Tablets,14.0,False
+MED025,2026-08,Multivitamin Tablets,6.0,False
+MED025,2026-09,Multivitamin Tablets,10.0,False
+MED025,2026-10,Multivitamin Tablets,,True
+MED022,2025-01,Insulin Glargine,1.0,False
+MED022,2025-02,Insulin Glargine,9.0,False
+MED022,2025-03,Insulin Glargine,3.0,False
+MED022,2025-04,Insulin Glargine,10.0,False
+MED022,2025-05,Insulin Glargine,,True
+MED022,2025-06,Insulin Glargine,3.0,False
+MED022,2025-07,Insulin Glargine,14.0,False
+MED022,2025-08,Insulin Glargine,14.0,False
+MED022,2025-09,Insulin Glargine,2.0,False
+MED022,2025-10,Insulin Glargine,10.0,False
+MED022,2025-11,Insulin Glargine,7.0,False
+MED022,2025-12,Insulin Glargine,15.0,False
+MED022,2026-01,Insulin Glargine,16.0,False
+MED022,2026-02,Insulin Glargine,12.0,False
+MED022,2026-03,Insulin Glargine,9.0,False
+MED022,2026-04,Insulin Glargine,5.0,False
+MED022,2026-05,Insulin Glargine,5.0,False
+MED022,2026-06,Insulin Glargine,2.0,False
+MED022,2026-07,Insulin Glargine,17.0,False
+MED022,2026-08,Insulin Glargine,14.0,False
+MED022,2026-09,Insulin Glargine,12.0,False
+MED022,2026-10,Insulin Glargine,8.0,False
+MED006,2025-01,Cetirizine 10mg,16.0,False
+MED006,2025-02,Cetirizine 10mg,16.0,False
+MED006,2025-03,Cetirizine 10mg,3.0,False
+MED006,2025-04,Cetirizine 10mg,6.0,False
+MED006,2025-05,Cetirizine 10mg,19.0,False
+MED006,2025-06,Cetirizine 10mg,11.0,False
+MED006,2025-07,Cetirizine 10mg,7.0,False
+MED006,2025-08,Cetirizine 10mg,,True
+MED006,2025-09,Cetirizine 10mg,5.0,False
+MED006,2025-10,Cetirizine 10mg,7.0,False
+MED006,2025-11,Cetirizine 10mg,12.0,False
+MED006,2025-12,Cetirizine 10mg,2.0,False
+MED006,2026-01,Cetirizine 10mg,8.0,False
+MED006,2026-02,Cetirizine 10mg,5.0,False
+MED006,2026-03,Cetirizine 10mg,6.0,False
+MED006,2026-04,Cetirizine 10mg,13.0,False
+MED006,2026-05,Cetirizine 10mg,11.0,False
+MED006,2026-06,Cetirizine 10mg,6.0,False
+MED006,2026-07,Cetirizine 10mg,13.0,False
+MED006,2026-08,Cetirizine 10mg,14.0,False
+MED006,2026-09,Cetirizine 10mg,1.0,False
+MED006,2026-10,Cetirizine 10mg,7.0,False
+MED019,2025-01,Salbutamol Inhaler,12.0,False
+MED019,2025-02,Salbutamol Inhaler,12.0,False
+MED019,2025-03,Salbutamol Inhaler,12.0,False
+MED019,2025-04,Salbutamol Inhaler,3.0,False
+MED019,2025-05,Salbutamol Inhaler,,True
+MED019,2025-06,Salbutamol Inhaler,5.0,False
+MED019,2025-07,Salbutamol Inhaler,14.0,False
+MED019,2025-08,Salbutamol Inhaler,1.0,False
+MED019,2025-09,Salbutamol Inhaler,,True
+MED019,2025-10,Salbutamol Inhaler,1.0,False
+MED019,2025-11,Salbutamol Inhaler,7.0,False
+MED019,2025-12,Salbutamol Inhaler,2.0,False
+MED019,2026-01,Salbutamol Inhaler,8.0,False
+MED019,2026-02,Salbutamol Inhaler,9.0,False
+MED019,2026-03,Salbutamol Inhaler,18.0,False
+MED019,2026-04,Salbutamol Inhaler,7.0,False
+MED019,2026-05,Salbutamol Inhaler,12.0,False
+MED019,2026-06,Salbutamol Inhaler,21.0,False
+MED019,2026-07,Salbutamol Inhaler,6.0,False
+MED019,2026-08,Salbutamol Inhaler,12.0,False
+MED019,2026-09,Salbutamol Inhaler,5.0,False
+MED019,2026-10,Salbutamol Inhaler,14.0,False
+MED013,2025-01,Omeprazole 20mg,9.0,False
+MED013,2025-02,Omeprazole 20mg,6.0,False
+MED013,2025-03,Omeprazole 20mg,27.0,False
+MED013,2025-04,Omeprazole 20mg,23.0,False
+MED013,2025-05,Omeprazole 20mg,10.0,False
+MED013,2025-06,Omeprazole 20mg,16.0,False
+MED013,2025-07,Omeprazole 20mg,4.0,False
+MED013,2025-08,Omeprazole 20mg,2.0,False
+MED013,2025-09,Omeprazole 20mg,6.0,False
+MED013,2025-10,Omeprazole 20mg,15.0,False
+MED013,2025-11,Omeprazole 20mg,12.0,False
+MED013,2025-12,Omeprazole 20mg,12.0,False
+MED013,2026-01,Omeprazole 20mg,10.0,False
+MED013,2026-02,Omeprazole 20mg,,True
+MED013,2026-03,Omeprazole 20mg,5.0,False
+MED013,2026-04,Omeprazole 20mg,5.0,False
+MED013,2026-05,Omeprazole 20mg,31.0,False
+MED013,2026-06,Omeprazole 20mg,12.0,False
+MED013,2026-07,Omeprazole 20mg,11.0,False
+MED013,2026-08,Omeprazole 20mg,2.0,False
+MED013,2026-09,Omeprazole 20mg,7.0,False
+MED013,2026-10,Omeprazole 20mg,,True
+MED021,2025-01,Clotrimazole Cream,3.0,False
+MED021,2025-02,Clotrimazole Cream,11.0,False
+MED021,2025-03,Clotrimazole Cream,9.0,False
+MED021,2025-04,Clotrimazole Cream,12.0,False
+MED021,2025-05,Clotrimazole Cream,1.0,False
+MED021,2025-06,Clotrimazole Cream,4.0,False
+MED021,2025-07,Clotrimazole Cream,9.0,False
+MED021,2025-08,Clotrimazole Cream,8.0,False
+MED021,2025-09,Clotrimazole Cream,6.0,False
+MED021,2025-10,Clotrimazole Cream,3.0,False
+MED021,2025-11,Clotrimazole Cream,,True
+MED021,2025-12,Clotrimazole Cream,11.0,False
+MED021,2026-01,Clotrimazole Cream,8.0,False
+MED021,2026-02,Clotrimazole Cream,8.0,False
+MED021,2026-03,Clotrimazole Cream,11.0,False
+MED021,2026-04,Clotrimazole Cream,10.0,False
+MED021,2026-05,Clotrimazole Cream,14.0,False
+MED021,2026-06,Clotrimazole Cream,8.0,False
+MED021,2026-07,Clotrimazole Cream,11.0,False
+MED021,2026-08,Clotrimazole Cream,11.0,False
+MED021,2026-09,Clotrimazole Cream,10.0,False
+MED021,2026-10,Clotrimazole Cream,25.0,False
+MED023,2025-01,Losartan 50mg,13.0,False
+MED023,2025-02,Losartan 50mg,2.0,False
+MED023,2025-03,Losartan 50mg,13.0,False
+MED023,2025-04,Losartan 50mg,6.0,False
+MED023,2025-05,Losartan 50mg,,True
+MED023,2025-06,Losartan 50mg,4.0,False
+MED023,2025-07,Losartan 50mg,14.0,False
+MED023,2025-08,Losartan 50mg,14.0,False
+MED023,2025-09,Losartan 50mg,11.0,False
+MED023,2025-10,Losartan 50mg,32.0,False
+MED023,2025-11,Losartan 50mg,4.0,False
+MED023,2025-12,Losartan 50mg,31.0,False
+MED023,2026-01,Losartan 50mg,4.0,False
+MED023,2026-02,Losartan 50mg,1.0,False
+MED023,2026-03,Losartan 50mg,3.0,False
+MED023,2026-04,Losartan 50mg,27.0,False
+MED023,2026-05,Losartan 50mg,2.0,False
+MED023,2026-06,Losartan 50mg,2.0,False
+MED023,2026-07,Losartan 50mg,11.0,False
+MED023,2026-08,Losartan 50mg,7.0,False
+MED023,2026-09,Losartan 50mg,8.0,False
+MED023,2026-10,Losartan 50mg,9.0,False
+MED008,2025-01,Metformin 500mg,8.0,False
+MED008,2025-02,Metformin 500mg,10.0,False
+MED008,2025-03,Metformin 500mg,13.0,False
+MED008,2025-04,Metformin 500mg,27.0,False
+MED008,2025-05,Metformin 500mg,6.0,False
+MED008,2025-06,Metformin 500mg,17.0,False
+MED008,2025-07,Metformin 500mg,28.0,False
+MED008,2025-08,Metformin 500mg,,True
+MED008,2025-09,Metformin 500mg,14.0,False
+MED008,2025-10,Metformin 500mg,,True
+MED008,2025-11,Metformin 500mg,1.0,False
+MED008,2025-12,Metformin 500mg,25.0,False
+MED008,2026-01,Metformin 500mg,7.0,False
+MED008,2026-02,Metformin 500mg,14.0,False
+MED008,2026-03,Metformin 500mg,2.0,False
+MED008,2026-04,Metformin 500mg,19.0,False
+MED008,2026-05,Metformin 500mg,5.0,False
+MED008,2026-06,Metformin 500mg,25.0,False
+MED008,2026-07,Metformin 500mg,14.0,False
+MED008,2026-08,Metformin 500mg,,True
+MED008,2026-09,Metformin 500mg,7.0,False
+MED008,2026-10,Metformin 500mg,1.0,False
+MED027,2025-01,Diclofenac Gel,,True
+MED027,2025-02,Diclofenac Gel,,True
+MED027,2025-03,Diclofenac Gel,13.0,False
+MED027,2025-04,Diclofenac Gel,8.0,False
+MED027,2025-05,Diclofenac Gel,4.0,False
+MED027,2025-06,Diclofenac Gel,14.0,False
+MED027,2025-07,Diclofenac Gel,,True
+MED027,2025-08,Diclofenac Gel,8.0,False
+MED027,2025-09,Diclofenac Gel,5.0,False
+MED027,2025-10,Diclofenac Gel,14.0,False
+MED027,2025-11,Diclofenac Gel,12.0,False
+MED027,2025-12,Diclofenac Gel,6.0,False
+MED027,2026-01,Diclofenac Gel,,True
+MED027,2026-02,Diclofenac Gel,24.0,False
+MED027,2026-03,Diclofenac Gel,8.0,False
+MED027,2026-04,Diclofenac Gel,,True
+MED027,2026-05,Diclofenac Gel,8.0,False
+MED027,2026-06,Diclofenac Gel,17.0,False
+MED027,2026-07,Diclofenac Gel,22.0,False
+MED027,2026-08,Diclofenac Gel,2.0,False
+MED027,2026-09,Diclofenac Gel,8.0,False
+MED027,2026-10,Diclofenac Gel,7.0,False
+MED009,2025-01,Glimepiride 2mg,3.0,False
+MED009,2025-02,Glimepiride 2mg,3.0,False
+MED009,2025-03,Glimepiride 2mg,26.0,False
+MED009,2025-04,Glimepiride 2mg,3.0,False
+MED009,2025-05,Glimepiride 2mg,20.0,False
+MED009,2025-06,Glimepiride 2mg,16.0,False
+MED009,2025-07,Glimepiride 2mg,11.0,False
+MED009,2025-08,Glimepiride 2mg,18.0,False
+MED009,2025-09,Glimepiride 2mg,4.0,False
+MED009,2025-10,Glimepiride 2mg,4.0,False
+MED009,2025-11,Glimepiride 2mg,12.0,False
+MED009,2025-12,Glimepiride 2mg,2.0,False
+MED009,2026-01,Glimepiride 2mg,6.0,False
+MED009,2026-02,Glimepiride 2mg,6.0,False
+MED009,2026-03,Glimepiride 2mg,24.0,False
+MED009,2026-04,Glimepiride 2mg,17.0,False
+MED009,2026-05,Glimepiride 2mg,11.0,False
+MED009,2026-06,Glimepiride 2mg,14.0,False
+MED009,2026-07,Glimepiride 2mg,12.0,False
+MED009,2026-08,Glimepiride 2mg,,True
+MED009,2026-09,Glimepiride 2mg,16.0,False
+MED009,2026-10,Glimepiride 2mg,2.0,False
+MED016,2025-01,Vitamin C 500mg,15.0,False
+MED016,2025-02,Vitamin C 500mg,20.0,False
+MED016,2025-03,Vitamin C 500mg,13.0,False
+MED016,2025-04,Vitamin C 500mg,17.0,False
+MED016,2025-05,Vitamin C 500mg,4.0,False
+MED016,2025-06,Vitamin C 500mg,2.0,False
+MED016,2025-07,Vitamin C 500mg,22.0,False
+MED016,2025-08,Vitamin C 500mg,9.0,False
+MED016,2025-09,Vitamin C 500mg,2.0,False
+MED016,2025-10,Vitamin C 500mg,31.0,False
+MED016,2025-11,Vitamin C 500mg,11.0,False
+MED016,2025-12,Vitamin C 500mg,9.0,False
+MED016,2026-01,Vitamin C 500mg,20.0,False
+MED016,2026-02,Vitamin C 500mg,3.0,False
+MED016,2026-03,Vitamin C 500mg,4.0,False
+MED016,2026-04,Vitamin C 500mg,3.0,False
+MED016,2026-05,Vitamin C 500mg,12.0,False
+MED016,2026-06,Vitamin C 500mg,11.0,False
+MED016,2026-07,Vitamin C 500mg,15.0,False
+MED016,2026-08,Vitamin C 500mg,11.0,False
+MED016,2026-09,Vitamin C 500mg,9.0,False
+MED016,2026-10,Vitamin C 500mg,3.0,False
+MED007,2025-01,Levocetirizine 5mg,9.0,False
+MED007,2025-02,Levocetirizine 5mg,19.0,False
+MED007,2025-03,Levocetirizine 5mg,6.0,False
+MED007,2025-04,Levocetirizine 5mg,29.0,False
+MED007,2025-05,Levocetirizine 5mg,6.0,False
+MED007,2025-06,Levocetirizine 5mg,3.0,False
+MED007,2025-07,Levocetirizine 5mg,27.0,False
+MED007,2025-08,Levocetirizine 5mg,6.0,False
+MED007,2025-09,Levocetirizine 5mg,1.0,False
+MED007,2025-10,Levocetirizine 5mg,2.0,False
+MED007,2025-11,Levocetirizine 5mg,1.0,False
+MED007,2025-12,Levocetirizine 5mg,,True
+MED007,2026-01,Levocetirizine 5mg,,True
+MED007,2026-02,Levocetirizine 5mg,2.0,False
+MED007,2026-03,Levocetirizine 5mg,2.0,False
+MED007,2026-04,Levocetirizine 5mg,,True
+MED007,2026-05,Levocetirizine 5mg,13.0,False
+MED007,2026-06,Levocetirizine 5mg,9.0,False
+MED007,2026-07,Levocetirizine 5mg,10.0,False
+MED007,2026-08,Levocetirizine 5mg,5.0,False
+MED007,2026-09,Levocetirizine 5mg,9.0,False
+MED007,2026-10,Levocetirizine 5mg,5.0,False
+MED011,2025-01,Telmisartan 40mg,9.0,False
+MED011,2025-02,Telmisartan 40mg,8.0,False
+MED011,2025-03,Telmisartan 40mg,1.0,False
+MED011,2025-04,Telmisartan 40mg,8.0,False
+MED011,2025-05,Telmisartan 40mg,2.0,False
+MED011,2025-06,Telmisartan 40mg,32.0,False
+MED011,2025-07,Telmisartan 40mg,7.0,False
+MED011,2025-08,Telmisartan 40mg,6.0,False
+MED011,2025-09,Telmisartan 40mg,14.0,False
+MED011,2025-10,Telmisartan 40mg,12.0,False
+MED011,2025-11,Telmisartan 40mg,4.0,False
+MED011,2025-12,Telmisartan 40mg,15.0,False
+MED011,2026-01,Telmisartan 40mg,13.0,False
+MED011,2026-02,Telmisartan 40mg,3.0,False
+MED011,2026-03,Telmisartan 40mg,8.0,False
+MED011,2026-04,Telmisartan 40mg,24.0,False
+MED011,2026-05,Telmisartan 40mg,7.0,False
+MED011,2026-06,Telmisartan 40mg,13.0,False
+MED011,2026-07,Telmisartan 40mg,3.0,False
+MED011,2026-08,Telmisartan 40mg,22.0,False
+MED011,2026-09,Telmisartan 40mg,4.0,False
+MED011,2026-10,Telmisartan 40mg,20.0,False
+MED028,2025-01,Cefixime 200mg,11.0,False
+MED028,2025-02,Cefixime 200mg,,True
+MED028,2025-03,Cefixime 200mg,7.0,False
+MED028,2025-04,Cefixime 200mg,12.0,False
+MED028,2025-05,Cefixime 200mg,5.0,False
+MED028,2025-06,Cefixime 200mg,26.0,False
+MED028,2025-07,Cefixime 200mg,28.0,False
+MED028,2025-08,Cefixime 200mg,12.0,False
+MED028,2025-09,Cefixime 200mg,9.0,False
+MED028,2025-10,Cefixime 200mg,5.0,False
+MED028,2025-11,Cefixime 200mg,21.0,False
+MED028,2025-12,Cefixime 200mg,4.0,False
+MED028,2026-01,Cefixime 200mg,,True
+MED028,2026-02,Cefixime 200mg,6.0,False
+MED028,2026-03,Cefixime 200mg,1.0,False
+MED028,2026-04,Cefixime 200mg,12.0,False
+MED028,2026-05,Cefixime 200mg,12.0,False
+MED028,2026-06,Cefixime 200mg,18.0,False
+MED028,2026-07,Cefixime 200mg,13.0,False
+MED028,2026-08,Cefixime 200mg,19.0,False
+MED028,2026-09,Cefixime 200mg,5.0,False
+MED028,2026-10,Cefixime 200mg,9.0,False
+MED024,2025-01,Domperidone 10mg,,True
+MED024,2025-02,Domperidone 10mg,18.0,False
+MED024,2025-03,Domperidone 10mg,,True
+MED024,2025-04,Domperidone 10mg,11.0,False
+MED024,2025-05,Domperidone 10mg,2.0,False
+MED024,2025-06,Domperidone 10mg,7.0,False
+MED024,2025-07,Domperidone 10mg,1.0,False
+MED024,2025-08,Domperidone 10mg,22.0,False
+MED024,2025-09,Domperidone 10mg,6.0,False
+MED024,2025-10,Domperidone 10mg,5.0,False
+MED024,2025-11,Domperidone 10mg,6.0,False
+MED024,2025-12,Domperidone 10mg,15.0,False
+MED024,2026-01,Domperidone 10mg,15.0,False
+MED024,2026-02,Domperidone 10mg,10.0,False
+MED024,2026-03,Domperidone 10mg,1.0,False
+MED024,2026-04,Domperidone 10mg,6.0,False
+MED024,2026-05,Domperidone 10mg,3.0,False
+MED024,2026-06,Domperidone 10mg,4.0,False
+MED024,2026-07,Domperidone 10mg,5.0,False
+MED024,2026-08,Domperidone 10mg,9.0,False
+MED024,2026-09,Domperidone 10mg,15.0,False
+MED024,2026-10,Domperidone 10mg,,True
+MED017,2025-01,Calcium + D3,8.0,False
+MED017,2025-02,Calcium + D3,12.0,False
+MED017,2025-03,Calcium + D3,12.0,False
+MED017,2025-04,Calcium + D3,5.0,False
+MED017,2025-05,Calcium + D3,4.0,False
+MED017,2025-06,Calcium + D3,16.0,False
+MED017,2025-07,Calcium + D3,18.0,False
+MED017,2025-08,Calcium + D3,2.0,False
+MED017,2025-09,Calcium + D3,3.0,False
+MED017,2025-10,Calcium + D3,4.0,False
+MED017,2025-11,Calcium + D3,4.0,False
+MED017,2025-12,Calcium + D3,9.0,False
+MED017,2026-01,Calcium + D3,11.0,False
+MED017,2026-02,Calcium + D3,,True
+MED017,2026-03,Calcium + D3,19.0,False
+MED017,2026-04,Calcium + D3,24.0,False
+MED017,2026-05,Calcium + D3,8.0,False
+MED017,2026-06,Calcium + D3,14.0,False
+MED017,2026-07,Calcium + D3,15.0,False
+MED017,2026-08,Calcium + D3,17.0,False
+MED017,2026-09,Calcium + D3,18.0,False
+MED017,2026-10,Calcium + D3,9.0,False
+MED015,2025-01,ORS Sachet,8.0,False
+MED015,2025-02,ORS Sachet,10.0,False
+MED015,2025-03,ORS Sachet,13.0,False
+MED015,2025-04,ORS Sachet,2.0,False
+MED015,2025-05,ORS Sachet,2.0,False
+MED015,2025-06,ORS Sachet,4.0,False
+MED015,2025-07,ORS Sachet,5.0,False
+MED015,2025-08,ORS Sachet,,True
+MED015,2025-09,ORS Sachet,7.0,False
+MED015,2025-10,ORS Sachet,,True
+MED015,2025-11,ORS Sachet,7.0,False
+MED015,2025-12,ORS Sachet,9.0,False
+MED015,2026-01,ORS Sachet,2.0,False
+MED015,2026-02,ORS Sachet,5.0,False
+MED015,2026-03,ORS Sachet,22.0,False
+MED015,2026-04,ORS Sachet,7.0,False
+MED015,2026-05,ORS Sachet,10.0,False
+MED015,2026-06,ORS Sachet,2.0,False
+MED015,2026-07,ORS Sachet,16.0,False
+MED015,2026-08,ORS Sachet,,True
+MED015,2026-09,ORS Sachet,16.0,False
+MED015,2026-10,ORS Sachet,16.0,False
+MED029,2025-01,Fluconazole 150mg,5.0,False
+MED029,2025-02,Fluconazole 150mg,19.0,False
+MED029,2025-03,Fluconazole 150mg,11.0,False
+MED029,2025-04,Fluconazole 150mg,13.0,False
+MED029,2025-05,Fluconazole 150mg,2.0,False
+MED029,2025-06,Fluconazole 150mg,16.0,False
+MED029,2025-07,Fluconazole 150mg,11.0,False
+MED029,2025-08,Fluconazole 150mg,1.0,False
+MED029,2025-09,Fluconazole 150mg,18.0,False
+MED029,2025-10,Fluconazole 150mg,24.0,False
+MED029,2025-11,Fluconazole 150mg,4.0,False
+MED029,2025-12,Fluconazole 150mg,10.0,False
+MED029,2026-01,Fluconazole 150mg,20.0,False
+MED029,2026-02,Fluconazole 150mg,13.0,False
+MED029,2026-03,Fluconazole 150mg,16.0,False
+MED029,2026-04,Fluconazole 150mg,,True
+MED029,2026-05,Fluconazole 150mg,1.0,False
+MED029,2026-06,Fluconazole 150mg,,True
+MED029,2026-07,Fluconazole 150mg,16.0,False
+MED029,2026-08,Fluconazole 150mg,2.0,False
+MED029,2026-09,Fluconazole 150mg,20.0,False
+MED029,2026-10,Fluconazole 150mg,12.0,False
+MED002,2025-01,Dolo 650mg,6.0,False
+MED002,2025-02,Dolo 650mg,3.0,False
+MED002,2025-03,Dolo 650mg,2.0,False
+MED002,2025-04,Dolo 650mg,11.0,False
+MED002,2025-05,Dolo 650mg,1.0,False
+MED002,2025-06,Dolo 650mg,18.0,False
+MED002,2025-07,Dolo 650mg,24.0,False
+MED002,2025-08,Dolo 650mg,,True
+MED002,2025-09,Dolo 650mg,12.0,False
+MED002,2025-10,Dolo 650mg,12.0,False
+MED002,2025-11,Dolo 650mg,1.0,False
+MED002,2025-12,Dolo 650mg,7.0,False
+MED002,2026-01,Dolo 650mg,33.0,False
+MED002,2026-02,Dolo 650mg,4.0,False
+MED002,2026-03,Dolo 650mg,18.0,False
+MED002,2026-04,Dolo 650mg,4.0,False
+MED002,2026-05,Dolo 650mg,12.0,False
+MED002,2026-06,Dolo 650mg,9.0,False
+MED002,2026-07,Dolo 650mg,4.0,False
+MED002,2026-08,Dolo 650mg,5.0,False
+MED002,2026-09,Dolo 650mg,9.0,False
+MED002,2026-10,Dolo 650mg,6.0,False
+MED018,2025-01,Cough Syrup 100ml,13.0,False
+MED018,2025-02,Cough Syrup 100ml,3.0,False
+MED018,2025-03,Cough Syrup 100ml,10.0,False
+MED018,2025-04,Cough Syrup 100ml,5.0,False
+MED018,2025-05,Cough Syrup 100ml,16.0,False
+MED018,2025-06,Cough Syrup 100ml,3.0,False
+MED018,2025-07,Cough Syrup 100ml,15.0,False
+MED018,2025-08,Cough Syrup 100ml,4.0,False
+MED018,2025-09,Cough Syrup 100ml,12.0,False
+MED018,2025-10,Cough Syrup 100ml,15.0,False
+MED018,2025-11,Cough Syrup 100ml,4.0,False
+MED018,2025-12,Cough Syrup 100ml,1.0,False
+MED018,2026-01,Cough Syrup 100ml,,True
+MED018,2026-02,Cough Syrup 100ml,5.0,False
+MED018,2026-03,Cough Syrup 100ml,12.0,False
+MED018,2026-04,Cough Syrup 100ml,3.0,False
+MED018,2026-05,Cough Syrup 100ml,4.0,False
+MED018,2026-06,Cough Syrup 100ml,6.0,False
+MED018,2026-07,Cough Syrup 100ml,3.0,False
+MED018,2026-08,Cough Syrup 100ml,,True
+MED018,2026-09,Cough Syrup 100ml,9.0,False
+MED018,2026-10,Cough Syrup 100ml,5.0,False
+MED010,2025-01,Amlodipine 5mg,3.0,False
+MED010,2025-02,Amlodipine 5mg,,True
+MED010,2025-03,Amlodipine 5mg,,True
+MED010,2025-04,Amlodipine 5mg,11.0,False
+MED010,2025-05,Amlodipine 5mg,12.0,False
+MED010,2025-06,Amlodipine 5mg,10.0,False
+MED010,2025-07,Amlodipine 5mg,16.0,False
+MED010,2025-08,Amlodipine 5mg,11.0,False
+MED010,2025-09,Amlodipine 5mg,,True
+MED010,2025-10,Amlodipine 5mg,8.0,False
+MED010,2025-11,Amlodipine 5mg,14.0,False
+MED010,2025-12,Amlodipine 5mg,6.0,False
+MED010,2026-01,Amlodipine 5mg,10.0,False
+MED010,2026-02,Amlodipine 5mg,17.0,False
+MED010,2026-03,Amlodipine 5mg,12.0,False
+MED010,2026-04,Amlodipine 5mg,14.0,False
+MED010,2026-05,Amlodipine 5mg,10.0,False
+MED010,2026-06,Amlodipine 5mg,9.0,False
+MED010,2026-07,Amlodipine 5mg,6.0,False
+MED010,2026-08,Amlodipine 5mg,6.0,False
+MED010,2026-09,Amlodipine 5mg,6.0,False
+MED010,2026-10,Amlodipine 5mg,5.0,False
+MED026,2025-01,Montelukast 10mg,7.0,False
+MED026,2025-02,Montelukast 10mg,6.0,False
+MED026,2025-03,Montelukast 10mg,25.0,False
+MED026,2025-04,Montelukast 10mg,13.0,False
+MED026,2025-05,Montelukast 10mg,5.0,False
+MED026,2025-06,Montelukast 10mg,1.0,False
+MED026,2025-07,Montelukast 10mg,18.0,False
+MED026,2025-08,Montelukast 10mg,,True
+MED026,2025-09,Montelukast 10mg,,True
+MED026,2025-10,Montelukast 10mg,9.0,False
+MED026,2025-11,Montelukast 10mg,19.0,False
+MED026,2025-12,Montelukast 10mg,1.0,False
+MED026,2026-01,Montelukast 10mg,5.0,False
+MED026,2026-02,Montelukast 10mg,16.0,False
+MED026,2026-03,Montelukast 10mg,6.0,False
+MED026,2026-04,Montelukast 10mg,3.0,False
+MED026,2026-05,Montelukast 10mg,2.0,False
+MED026,2026-06,Montelukast 10mg,15.0,False
+MED026,2026-07,Montelukast 10mg,4.0,False
+MED026,2026-08,Montelukast 10mg,7.0,False
+MED026,2026-09,Montelukast 10mg,10.0,False
+MED026,2026-10,Montelukast 10mg,8.0,False
+MED004,2025-01,Amoxicillin 500mg,17.0,False
+MED004,2025-02,Amoxicillin 500mg,1.0,False
+MED004,2025-03,Amoxicillin 500mg,11.0,False
+MED004,2025-04,Amoxicillin 500mg,3.0,False
+MED004,2025-05,Amoxicillin 500mg,12.0,False
+MED004,2025-06,Amoxicillin 500mg,10.0,False
+MED004,2025-07,Amoxicillin 500mg,15.0,False
+MED004,2025-08,Amoxicillin 500mg,4.0,False
+MED004,2025-09,Amoxicillin 500mg,9.0,False
+MED004,2025-10,Amoxicillin 500mg,7.0,False
+MED004,2025-11,Amoxicillin 500mg,19.0,False
+MED004,2025-12,Amoxicillin 500mg,14.0,False
+MED004,2026-01,Amoxicillin 500mg,3.0,False
+MED004,2026-02,Amoxicillin 500mg,17.0,False
+MED004,2026-03,Amoxicillin 500mg,8.0,False
+MED004,2026-04,Amoxicillin 500mg,14.0,False
+MED004,2026-05,Amoxicillin 500mg,15.0,False
+MED004,2026-06,Amoxicillin 500mg,24.0,False
+MED004,2026-07,Amoxicillin 500mg,1.0,False
+MED004,2026-08,Amoxicillin 500mg,4.0,False
+MED004,2026-09,Amoxicillin 500mg,9.0,False
+MED004,2026-10,Amoxicillin 500mg,14.0,False
+MED012,2025-01,Atorvastatin 10mg,8.0,False
+MED012,2025-02,Atorvastatin 10mg,4.0,False
+MED012,2025-03,Atorvastatin 10mg,13.0,False
+MED012,2025-04,Atorvastatin 10mg,,True
+MED012,2025-05,Atorvastatin 10mg,,True
+MED012,2025-06,Atorvastatin 10mg,13.0,False
+MED012,2025-07,Atorvastatin 10mg,4.0,False
+MED012,2025-08,Atorvastatin 10mg,9.0,False
+MED012,2025-09,Atorvastatin 10mg,5.0,False
+MED012,2025-10,Atorvastatin 10mg,6.0,False
+MED012,2025-11,Atorvastatin 10mg,7.0,False
+MED012,2025-12,Atorvastatin 10mg,21.0,False
+MED012,2026-01,Atorvastatin 10mg,10.0,False
+MED012,2026-02,Atorvastatin 10mg,,True
+MED012,2026-03,Atorvastatin 10mg,12.0,False
+MED012,2026-04,Atorvastatin 10mg,,True
+MED012,2026-05,Atorvastatin 10mg,4.0,False
+MED012,2026-06,Atorvastatin 10mg,13.0,False
+MED012,2026-07,Atorvastatin 10mg,6.0,False
+MED012,2026-08,Atorvastatin 10mg,5.0,False
+MED012,2026-09,Atorvastatin 10mg,1.0,False
+MED012,2026-10,Atorvastatin 10mg,,True
+MED030,2025-01,ORS Ready-to-Drink,1.0,False
+MED030,2025-02,ORS Ready-to-Drink,2.0,False
+MED030,2025-03,ORS Ready-to-Drink,12.0,False
+MED030,2025-04,ORS Ready-to-Drink,9.0,False
+MED030,2025-05,ORS Ready-to-Drink,,True
+MED030,2025-06,ORS Ready-to-Drink,6.0,False
+MED030,2025-07,ORS Ready-to-Drink,,True
+MED030,2025-08,ORS Ready-to-Drink,3.0,False
+MED030,2025-09,ORS Ready-to-Drink,1.0,False
+MED030,2025-10,ORS Ready-to-Drink,19.0,False
+MED030,2025-11,ORS Ready-to-Drink,15.0,False
+MED030,2025-12,ORS Ready-to-Drink,11.0,False
+MED030,2026-01,ORS Ready-to-Drink,3.0,False
+MED030,2026-02,ORS Ready-to-Drink,2.0,False
+MED030,2026-03,ORS Ready-to-Drink,20.0,False
+MED030,2026-04,ORS Ready-to-Drink,7.0,False
+MED030,2026-05,ORS Ready-to-Drink,10.0,False
+MED030,2026-06,ORS Ready-to-Drink,12.0,False
+MED030,2026-07,ORS Ready-to-Drink,6.0,False
+MED030,2026-08,ORS Ready-to-Drink,10.0,False
+MED030,2026-09,ORS Ready-to-Drink,6.0,False
+MED030,2026-10,ORS Ready-to-Drink,22.0,False
+MED003,2025-01,Ibuprofen 400mg,4.0,False
+MED003,2025-02,Ibuprofen 400mg,8.0,False
+MED003,2025-03,Ibuprofen 400mg,15.0,False
+MED003,2025-04,Ibuprofen 400mg,2.0,False
+MED003,2025-05,Ibuprofen 400mg,,True
+MED003,2025-06,Ibuprofen 400mg,,True
+MED003,2025-07,Ibuprofen 400mg,10.0,False
+MED003,2025-08,Ibuprofen 400mg,10.0,False
+MED003,2025-09,Ibuprofen 400mg,10.0,False
+MED003,2025-10,Ibuprofen 400mg,8.0,False
+MED003,2025-11,Ibuprofen 400mg,17.0,False
+MED003,2025-12,Ibuprofen 400mg,17.0,False
+MED003,2026-01,Ibuprofen 400mg,1.0,False
+MED003,2026-02,Ibuprofen 400mg,,True
+MED003,2026-03,Ibuprofen 400mg,7.0,False
+MED003,2026-04,Ibuprofen 400mg,20.0,False
+MED003,2026-05,Ibuprofen 400mg,,True
+MED003,2026-06,Ibuprofen 400mg,11.0,False
+MED003,2026-07,Ibuprofen 400mg,10.0,False
+MED003,2026-08,Ibuprofen 400mg,7.0,False
+MED003,2026-09,Ibuprofen 400mg,5.0,False
+MED003,2026-10,Ibuprofen 400mg,10.0,False

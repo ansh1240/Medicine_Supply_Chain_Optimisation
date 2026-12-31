@@ -1,0 +1,601 @@
+Medicine_ID,Medicine_Name,Transaction_Count,Total_Quantity,Recorded_Sale_Days,Sale_Month
+MED001,Paracetamol 500mg,4,12,4,2025-01
+MED001,Paracetamol 500mg,2,4,2,2025-02
+MED001,Paracetamol 500mg,2,8,2,2025-03
+MED001,Paracetamol 500mg,4,10,4,2025-04
+MED001,Paracetamol 500mg,1,3,1,2025-06
+MED001,Paracetamol 500mg,1,3,1,2025-07
+MED001,Paracetamol 500mg,2,4,2,2025-08
+MED001,Paracetamol 500mg,1,4,1,2025-09
+MED001,Paracetamol 500mg,3,11,2,2025-10
+MED001,Paracetamol 500mg,3,7,3,2025-11
+MED001,Paracetamol 500mg,2,13,2,2025-12
+MED001,Paracetamol 500mg,5,12,4,2026-01
+MED001,Paracetamol 500mg,3,13,3,2026-02
+MED001,Paracetamol 500mg,2,6,2,2026-03
+MED001,Paracetamol 500mg,2,6,2,2026-05
+MED001,Paracetamol 500mg,3,8,3,2026-06
+MED001,Paracetamol 500mg,3,5,3,2026-07
+MED001,Paracetamol 500mg,3,5,3,2026-08
+MED001,Paracetamol 500mg,1,8,1,2026-10
+MED002,Dolo 650mg,2,6,2,2025-01
+MED002,Dolo 650mg,2,3,2,2025-02
+MED002,Dolo 650mg,1,2,1,2025-03
+MED002,Dolo 650mg,4,11,4,2025-04
+MED002,Dolo 650mg,1,1,1,2025-05
+MED002,Dolo 650mg,3,18,3,2025-06
+MED002,Dolo 650mg,5,24,5,2025-07
+MED002,Dolo 650mg,4,12,4,2025-09
+MED002,Dolo 650mg,4,12,4,2025-10
+MED002,Dolo 650mg,1,1,1,2025-11
+MED002,Dolo 650mg,3,7,3,2025-12
+MED002,Dolo 650mg,6,33,6,2026-01
+MED002,Dolo 650mg,2,4,2,2026-02
+MED002,Dolo 650mg,4,18,3,2026-03
+MED002,Dolo 650mg,2,4,2,2026-04
+MED002,Dolo 650mg,3,12,3,2026-05
+MED002,Dolo 650mg,3,9,3,2026-06
+MED002,Dolo 650mg,1,4,1,2026-07
+MED002,Dolo 650mg,1,5,1,2026-08
+MED002,Dolo 650mg,2,9,2,2026-09
+MED002,Dolo 650mg,2,6,2,2026-10
+MED003,Ibuprofen 400mg,1,4,1,2025-01
+MED003,Ibuprofen 400mg,3,8,3,2025-02
+MED003,Ibuprofen 400mg,3,15,3,2025-03
+MED003,Ibuprofen 400mg,1,2,1,2025-04
+MED003,Ibuprofen 400mg,3,10,3,2025-07
+MED003,Ibuprofen 400mg,1,10,1,2025-08
+MED003,Ibuprofen 400mg,1,10,1,2025-09
+MED003,Ibuprofen 400mg,2,8,2,2025-10
+MED003,Ibuprofen 400mg,4,17,4,2025-11
+MED003,Ibuprofen 400mg,5,17,5,2025-12
+MED003,Ibuprofen 400mg,1,1,1,2026-01
+MED003,Ibuprofen 400mg,2,7,2,2026-03
+MED003,Ibuprofen 400mg,5,20,5,2026-04
+MED003,Ibuprofen 400mg,2,11,2,2026-06
+MED003,Ibuprofen 400mg,1,10,1,2026-07
+MED003,Ibuprofen 400mg,2,7,2,2026-08
+MED003,Ibuprofen 400mg,3,5,3,2026-09
+MED003,Ibuprofen 400mg,3,10,3,2026-10
+MED004,Amoxicillin 500mg,5,17,5,2025-01
+MED004,Amoxicillin 500mg,1,1,1,2025-02
+MED004,Amoxicillin 500mg,2,11,2,2025-03
+MED004,Amoxicillin 500mg,1,3,1,2025-04
+MED004,Amoxicillin 500mg,3,12,3,2025-05
+MED004,Amoxicillin 500mg,3,10,3,2025-06
+MED004,Amoxicillin 500mg,4,15,4,2025-07
+MED004,Amoxicillin 500mg,3,4,3,2025-08
+MED004,Amoxicillin 500mg,2,9,2,2025-09
+MED004,Amoxicillin 500mg,2,7,2,2025-10
+MED004,Amoxicillin 500mg,5,19,5,2025-11
+MED004,Amoxicillin 500mg,2,14,2,2025-12
+MED004,Amoxicillin 500mg,1,3,1,2026-01
+MED004,Amoxicillin 500mg,3,17,3,2026-02
+MED004,Amoxicillin 500mg,3,8,3,2026-03
+MED004,Amoxicillin 500mg,3,14,3,2026-04
+MED004,Amoxicillin 500mg,3,15,3,2026-05
+MED004,Amoxicillin 500mg,4,24,4,2026-06
+MED004,Amoxicillin 500mg,1,1,1,2026-07
+MED004,Amoxicillin 500mg,1,4,1,2026-08
+MED004,Amoxicillin 500mg,2,9,2,2026-09
+MED004,Amoxicillin 500mg,5,14,5,2026-10
+MED005,Azithromycin 500mg,3,12,3,2025-01
+MED005,Azithromycin 500mg,3,22,3,2025-03
+MED005,Azithromycin 500mg,1,6,1,2025-04
+MED005,Azithromycin 500mg,1,3,1,2025-05
+MED005,Azithromycin 500mg,1,2,1,2025-06
+MED005,Azithromycin 500mg,2,3,2,2025-07
+MED005,Azithromycin 500mg,2,13,2,2025-08
+MED005,Azithromycin 500mg,2,7,2,2025-09
+MED005,Azithromycin 500mg,1,8,1,2025-10
+MED005,Azithromycin 500mg,2,6,2,2025-11
+MED005,Azithromycin 500mg,5,19,4,2025-12
+MED005,Azithromycin 500mg,2,7,2,2026-01
+MED005,Azithromycin 500mg,2,6,2,2026-03
+MED005,Azithromycin 500mg,2,5,2,2026-04
+MED005,Azithromycin 500mg,3,15,3,2026-06
+MED005,Azithromycin 500mg,4,16,4,2026-07
+MED005,Azithromycin 500mg,2,10,2,2026-08
+MED005,Azithromycin 500mg,1,4,1,2026-09
+MED005,Azithromycin 500mg,3,9,3,2026-10
+MED006,Cetirizine 10mg,5,16,4,2025-01
+MED006,Cetirizine 10mg,2,16,2,2025-02
+MED006,Cetirizine 10mg,2,3,2,2025-03
+MED006,Cetirizine 10mg,2,6,2,2025-04
+MED006,Cetirizine 10mg,4,19,3,2025-05
+MED006,Cetirizine 10mg,2,11,2,2025-06
+MED006,Cetirizine 10mg,2,7,2,2025-07
+MED006,Cetirizine 10mg,2,5,2,2025-09
+MED006,Cetirizine 10mg,2,7,2,2025-10
+MED006,Cetirizine 10mg,2,12,2,2025-11
+MED006,Cetirizine 10mg,1,2,1,2025-12
+MED006,Cetirizine 10mg,1,8,1,2026-01
+MED006,Cetirizine 10mg,2,5,2,2026-02
+MED006,Cetirizine 10mg,2,6,2,2026-03
+MED006,Cetirizine 10mg,2,13,2,2026-04
+MED006,Cetirizine 10mg,2,11,2,2026-05
+MED006,Cetirizine 10mg,2,6,2,2026-06
+MED006,Cetirizine 10mg,4,13,4,2026-07
+MED006,Cetirizine 10mg,2,14,2,2026-08
+MED006,Cetirizine 10mg,1,1,1,2026-09
+MED006,Cetirizine 10mg,2,7,2,2026-10
+MED007,Levocetirizine 5mg,3,9,3,2025-01
+MED007,Levocetirizine 5mg,3,19,3,2025-02
+MED007,Levocetirizine 5mg,2,6,2,2025-03
+MED007,Levocetirizine 5mg,5,29,5,2025-04
+MED007,Levocetirizine 5mg,2,6,2,2025-05
+MED007,Levocetirizine 5mg,1,3,1,2025-06
+MED007,Levocetirizine 5mg,4,27,4,2025-07
+MED007,Levocetirizine 5mg,2,6,2,2025-08
+MED007,Levocetirizine 5mg,1,1,1,2025-09
+MED007,Levocetirizine 5mg,1,2,1,2025-10
+MED007,Levocetirizine 5mg,1,1,1,2025-11
+MED007,Levocetirizine 5mg,1,2,1,2026-02
+MED007,Levocetirizine 5mg,1,2,1,2026-03
+MED007,Levocetirizine 5mg,2,13,2,2026-05
+MED007,Levocetirizine 5mg,3,9,3,2026-06
+MED007,Levocetirizine 5mg,3,10,3,2026-07
+MED007,Levocetirizine 5mg,2,5,2,2026-08
+MED007,Levocetirizine 5mg,2,9,2,2026-09
+MED007,Levocetirizine 5mg,2,5,2,2026-10
+MED008,Metformin 500mg,3,8,3,2025-01
+MED008,Metformin 500mg,2,10,2,2025-02
+MED008,Metformin 500mg,4,13,4,2025-03
+MED008,Metformin 500mg,4,27,3,2025-04
+MED008,Metformin 500mg,1,6,1,2025-05
+MED008,Metformin 500mg,4,17,4,2025-06
+MED008,Metformin 500mg,5,28,5,2025-07
+MED008,Metformin 500mg,2,14,2,2025-09
+MED008,Metformin 500mg,1,1,1,2025-11
+MED008,Metformin 500mg,5,25,5,2025-12
+MED008,Metformin 500mg,2,7,2,2026-01
+MED008,Metformin 500mg,3,14,3,2026-02
+MED008,Metformin 500mg,1,2,1,2026-03
+MED008,Metformin 500mg,3,19,3,2026-04
+MED008,Metformin 500mg,3,5,3,2026-05
+MED008,Metformin 500mg,4,25,4,2026-06
+MED008,Metformin 500mg,2,14,2,2026-07
+MED008,Metformin 500mg,2,7,2,2026-09
+MED008,Metformin 500mg,1,1,1,2026-10
+MED009,Glimepiride 2mg,2,3,2,2025-01
+MED009,Glimepiride 2mg,1,3,1,2025-02
+MED009,Glimepiride 2mg,7,26,4,2025-03
+MED009,Glimepiride 2mg,3,3,2,2025-04
+MED009,Glimepiride 2mg,5,20,5,2025-05
+MED009,Glimepiride 2mg,6,16,5,2025-06
+MED009,Glimepiride 2mg,2,11,2,2025-07
+MED009,Glimepiride 2mg,3,18,2,2025-08
+MED009,Glimepiride 2mg,2,4,2,2025-09
+MED009,Glimepiride 2mg,2,4,2,2025-10
+MED009,Glimepiride 2mg,3,12,2,2025-11
+MED009,Glimepiride 2mg,2,2,2,2025-12
+MED009,Glimepiride 2mg,1,6,1,2026-01
+MED009,Glimepiride 2mg,3,6,3,2026-02
+MED009,Glimepiride 2mg,3,24,3,2026-03
+MED009,Glimepiride 2mg,3,17,3,2026-04
+MED009,Glimepiride 2mg,4,11,3,2026-05
+MED009,Glimepiride 2mg,6,14,6,2026-06
+MED009,Glimepiride 2mg,3,12,3,2026-07
+MED009,Glimepiride 2mg,3,16,3,2026-09
+MED009,Glimepiride 2mg,1,2,1,2026-10
+MED010,Amlodipine 5mg,2,3,2,2025-01
+MED010,Amlodipine 5mg,5,11,5,2025-04
+MED010,Amlodipine 5mg,3,12,3,2025-05
+MED010,Amlodipine 5mg,3,10,3,2025-06
+MED010,Amlodipine 5mg,2,16,2,2025-07
+MED010,Amlodipine 5mg,3,11,3,2025-08
+MED010,Amlodipine 5mg,1,8,1,2025-10
+MED010,Amlodipine 5mg,2,14,2,2025-11
+MED010,Amlodipine 5mg,1,6,1,2025-12
+MED010,Amlodipine 5mg,4,10,4,2026-01
+MED010,Amlodipine 5mg,3,17,3,2026-02
+MED010,Amlodipine 5mg,3,12,3,2026-03
+MED010,Amlodipine 5mg,3,14,3,2026-04
+MED010,Amlodipine 5mg,3,10,3,2026-05
+MED010,Amlodipine 5mg,2,9,2,2026-06
+MED010,Amlodipine 5mg,2,6,2,2026-07
+MED010,Amlodipine 5mg,2,6,2,2026-08
+MED010,Amlodipine 5mg,1,6,1,2026-09
+MED010,Amlodipine 5mg,2,5,2,2026-10
+MED011,Telmisartan 40mg,3,9,3,2025-01
+MED011,Telmisartan 40mg,4,8,4,2025-02
+MED011,Telmisartan 40mg,1,1,1,2025-03
+MED011,Telmisartan 40mg,2,8,2,2025-04
+MED011,Telmisartan 40mg,1,2,1,2025-05
+MED011,Telmisartan 40mg,6,32,6,2025-06
+MED011,Telmisartan 40mg,4,7,4,2025-07
+MED011,Telmisartan 40mg,2,6,2,2025-08
+MED011,Telmisartan 40mg,2,14,2,2025-09
+MED011,Telmisartan 40mg,2,12,2,2025-10
+MED011,Telmisartan 40mg,2,4,2,2025-11
+MED011,Telmisartan 40mg,4,15,4,2025-12
+MED011,Telmisartan 40mg,3,13,3,2026-01
+MED011,Telmisartan 40mg,1,3,1,2026-02
+MED011,Telmisartan 40mg,2,8,2,2026-03
+MED011,Telmisartan 40mg,4,24,4,2026-04
+MED011,Telmisartan 40mg,2,7,2,2026-05
+MED011,Telmisartan 40mg,3,13,3,2026-06
+MED011,Telmisartan 40mg,1,3,1,2026-07
+MED011,Telmisartan 40mg,6,22,6,2026-08
+MED011,Telmisartan 40mg,2,4,2,2026-09
+MED011,Telmisartan 40mg,4,20,4,2026-10
+MED012,Atorvastatin 10mg,2,8,2,2025-01
+MED012,Atorvastatin 10mg,2,4,2,2025-02
+MED012,Atorvastatin 10mg,3,13,3,2025-03
+MED012,Atorvastatin 10mg,3,13,3,2025-06
+MED012,Atorvastatin 10mg,1,4,1,2025-07
+MED012,Atorvastatin 10mg,3,9,3,2025-08
+MED012,Atorvastatin 10mg,2,5,2,2025-09
+MED012,Atorvastatin 10mg,2,6,2,2025-10
+MED012,Atorvastatin 10mg,4,7,4,2025-11
+MED012,Atorvastatin 10mg,5,21,4,2025-12
+MED012,Atorvastatin 10mg,2,10,2,2026-01
+MED012,Atorvastatin 10mg,3,12,3,2026-03
+MED012,Atorvastatin 10mg,1,4,1,2026-05
+MED012,Atorvastatin 10mg,3,13,3,2026-06
+MED012,Atorvastatin 10mg,2,6,2,2026-07
+MED012,Atorvastatin 10mg,1,5,1,2026-08
+MED012,Atorvastatin 10mg,1,1,1,2026-09
+MED013,Omeprazole 20mg,4,9,4,2025-01
+MED013,Omeprazole 20mg,1,6,1,2025-02
+MED013,Omeprazole 20mg,3,27,3,2025-03
+MED013,Omeprazole 20mg,5,23,5,2025-04
+MED013,Omeprazole 20mg,2,10,2,2025-05
+MED013,Omeprazole 20mg,2,16,2,2025-06
+MED013,Omeprazole 20mg,3,4,3,2025-07
+MED013,Omeprazole 20mg,1,2,1,2025-08
+MED013,Omeprazole 20mg,2,6,2,2025-09
+MED013,Omeprazole 20mg,4,15,4,2025-10
+MED013,Omeprazole 20mg,2,12,2,2025-11
+MED013,Omeprazole 20mg,3,12,3,2025-12
+MED013,Omeprazole 20mg,1,10,1,2026-01
+MED013,Omeprazole 20mg,2,5,2,2026-03
+MED013,Omeprazole 20mg,1,5,1,2026-04
+MED013,Omeprazole 20mg,5,31,5,2026-05
+MED013,Omeprazole 20mg,2,12,2,2026-06
+MED013,Omeprazole 20mg,4,11,4,2026-07
+MED013,Omeprazole 20mg,1,2,1,2026-08
+MED013,Omeprazole 20mg,2,7,2,2026-09
+MED014,Pantoprazole 40mg,2,6,2,2025-01
+MED014,Pantoprazole 40mg,1,3,1,2025-02
+MED014,Pantoprazole 40mg,3,7,3,2025-03
+MED014,Pantoprazole 40mg,3,15,3,2025-04
+MED014,Pantoprazole 40mg,1,6,1,2025-05
+MED014,Pantoprazole 40mg,1,8,1,2025-06
+MED014,Pantoprazole 40mg,3,12,3,2025-07
+MED014,Pantoprazole 40mg,5,20,5,2025-08
+MED014,Pantoprazole 40mg,3,7,3,2025-09
+MED014,Pantoprazole 40mg,6,13,5,2025-10
+MED014,Pantoprazole 40mg,2,12,2,2025-11
+MED014,Pantoprazole 40mg,1,5,1,2025-12
+MED014,Pantoprazole 40mg,1,2,1,2026-01
+MED014,Pantoprazole 40mg,3,18,3,2026-02
+MED014,Pantoprazole 40mg,2,8,2,2026-03
+MED014,Pantoprazole 40mg,1,2,1,2026-04
+MED014,Pantoprazole 40mg,4,11,4,2026-05
+MED014,Pantoprazole 40mg,1,3,1,2026-06
+MED014,Pantoprazole 40mg,5,38,5,2026-07
+MED014,Pantoprazole 40mg,2,5,2,2026-08
+MED014,Pantoprazole 40mg,4,21,4,2026-09
+MED014,Pantoprazole 40mg,6,10,6,2026-10
+MED015,ORS Sachet,1,8,1,2025-01
+MED015,ORS Sachet,2,10,2,2025-02
+MED015,ORS Sachet,2,13,2,2025-03
+MED015,ORS Sachet,1,2,1,2025-04
+MED015,ORS Sachet,1,2,1,2025-05
+MED015,ORS Sachet,1,4,1,2025-06
+MED015,ORS Sachet,2,5,2,2025-07
+MED015,ORS Sachet,2,7,2,2025-09
+MED015,ORS Sachet,3,7,3,2025-11
+MED015,ORS Sachet,3,9,3,2025-12
+MED015,ORS Sachet,2,2,2,2026-01
+MED015,ORS Sachet,1,5,1,2026-02
+MED015,ORS Sachet,5,22,5,2026-03
+MED015,ORS Sachet,2,7,2,2026-04
+MED015,ORS Sachet,3,10,3,2026-05
+MED015,ORS Sachet,2,2,2,2026-06
+MED015,ORS Sachet,3,16,3,2026-07
+MED015,ORS Sachet,4,16,4,2026-09
+MED015,ORS Sachet,4,16,4,2026-10
+MED016,Vitamin C 500mg,7,15,7,2025-01
+MED016,Vitamin C 500mg,3,20,3,2025-02
+MED016,Vitamin C 500mg,4,13,4,2025-03
+MED016,Vitamin C 500mg,5,17,5,2025-04
+MED016,Vitamin C 500mg,1,4,1,2025-05
+MED016,Vitamin C 500mg,2,2,2,2025-06
+MED016,Vitamin C 500mg,5,22,5,2025-07
+MED016,Vitamin C 500mg,3,9,3,2025-08
+MED016,Vitamin C 500mg,1,2,1,2025-09
+MED016,Vitamin C 500mg,8,31,8,2025-10
+MED016,Vitamin C 500mg,5,11,5,2025-11
+MED016,Vitamin C 500mg,3,9,3,2025-12
+MED016,Vitamin C 500mg,6,20,6,2026-01
+MED016,Vitamin C 500mg,1,3,1,2026-02
+MED016,Vitamin C 500mg,1,4,1,2026-03
+MED016,Vitamin C 500mg,1,3,1,2026-04
+MED016,Vitamin C 500mg,2,12,2,2026-05
+MED016,Vitamin C 500mg,4,11,4,2026-06
+MED016,Vitamin C 500mg,3,15,3,2026-07
+MED016,Vitamin C 500mg,2,11,2,2026-08
+MED016,Vitamin C 500mg,3,9,3,2026-09
+MED016,Vitamin C 500mg,1,3,1,2026-10
+MED017,Calcium + D3,1,8,1,2025-01
+MED017,Calcium + D3,1,12,1,2025-02
+MED017,Calcium + D3,4,12,4,2025-03
+MED017,Calcium + D3,2,5,2,2025-04
+MED017,Calcium + D3,1,4,1,2025-05
+MED017,Calcium + D3,3,16,3,2025-06
+MED017,Calcium + D3,4,18,4,2025-07
+MED017,Calcium + D3,1,2,1,2025-08
+MED017,Calcium + D3,1,3,1,2025-09
+MED017,Calcium + D3,1,4,1,2025-10
+MED017,Calcium + D3,1,4,1,2025-11
+MED017,Calcium + D3,3,9,3,2025-12
+MED017,Calcium + D3,4,11,4,2026-01
+MED017,Calcium + D3,4,19,3,2026-03
+MED017,Calcium + D3,3,24,3,2026-04
+MED017,Calcium + D3,2,8,2,2026-05
+MED017,Calcium + D3,2,14,2,2026-06
+MED017,Calcium + D3,2,15,2,2026-07
+MED017,Calcium + D3,3,17,2,2026-08
+MED017,Calcium + D3,3,18,3,2026-09
+MED017,Calcium + D3,3,9,3,2026-10
+MED018,Cough Syrup 100ml,2,13,2,2025-01
+MED018,Cough Syrup 100ml,2,3,2,2025-02
+MED018,Cough Syrup 100ml,4,10,4,2025-03
+MED018,Cough Syrup 100ml,1,5,1,2025-04
+MED018,Cough Syrup 100ml,3,16,3,2025-05
+MED018,Cough Syrup 100ml,1,3,1,2025-06
+MED018,Cough Syrup 100ml,5,15,4,2025-07
+MED018,Cough Syrup 100ml,1,4,1,2025-08
+MED018,Cough Syrup 100ml,2,12,2,2025-09
+MED018,Cough Syrup 100ml,3,15,3,2025-10
+MED018,Cough Syrup 100ml,2,4,2,2025-11
+MED018,Cough Syrup 100ml,1,1,1,2025-12
+MED018,Cough Syrup 100ml,1,5,1,2026-02
+MED018,Cough Syrup 100ml,2,12,2,2026-03
+MED018,Cough Syrup 100ml,1,3,1,2026-04
+MED018,Cough Syrup 100ml,1,4,1,2026-05
+MED018,Cough Syrup 100ml,1,6,1,2026-06
+MED018,Cough Syrup 100ml,1,3,1,2026-07
+MED018,Cough Syrup 100ml,2,9,2,2026-09
+MED018,Cough Syrup 100ml,2,5,2,2026-10
+MED019,Salbutamol Inhaler,4,12,4,2025-01
+MED019,Salbutamol Inhaler,4,12,4,2025-02
+MED019,Salbutamol Inhaler,4,12,3,2025-03
+MED019,Salbutamol Inhaler,1,3,1,2025-04
+MED019,Salbutamol Inhaler,3,5,3,2025-06
+MED019,Salbutamol Inhaler,4,14,4,2025-07
+MED019,Salbutamol Inhaler,1,1,1,2025-08
+MED019,Salbutamol Inhaler,1,1,1,2025-10
+MED019,Salbutamol Inhaler,3,7,3,2025-11
+MED019,Salbutamol Inhaler,1,2,1,2025-12
+MED019,Salbutamol Inhaler,3,8,3,2026-01
+MED019,Salbutamol Inhaler,2,9,2,2026-02
+MED019,Salbutamol Inhaler,2,18,2,2026-03
+MED019,Salbutamol Inhaler,2,7,2,2026-04
+MED019,Salbutamol Inhaler,2,12,2,2026-05
+MED019,Salbutamol Inhaler,4,21,4,2026-06
+MED019,Salbutamol Inhaler,2,6,2,2026-07
+MED019,Salbutamol Inhaler,2,12,2,2026-08
+MED019,Salbutamol Inhaler,2,5,2,2026-09
+MED019,Salbutamol Inhaler,4,14,4,2026-10
+MED020,Mupirocin Ointment,2,10,2,2025-01
+MED020,Mupirocin Ointment,2,6,2,2025-02
+MED020,Mupirocin Ointment,2,5,2,2025-03
+MED020,Mupirocin Ointment,2,3,2,2025-04
+MED020,Mupirocin Ointment,1,12,1,2025-05
+MED020,Mupirocin Ointment,1,2,1,2025-06
+MED020,Mupirocin Ointment,2,10,2,2025-07
+MED020,Mupirocin Ointment,1,6,1,2025-08
+MED020,Mupirocin Ointment,2,14,2,2025-09
+MED020,Mupirocin Ointment,4,6,4,2025-11
+MED020,Mupirocin Ointment,1,2,1,2025-12
+MED020,Mupirocin Ointment,2,9,2,2026-01
+MED020,Mupirocin Ointment,3,11,3,2026-02
+MED020,Mupirocin Ointment,3,10,3,2026-03
+MED020,Mupirocin Ointment,3,12,3,2026-04
+MED020,Mupirocin Ointment,2,14,1,2026-05
+MED020,Mupirocin Ointment,3,13,2,2026-06
+MED020,Mupirocin Ointment,2,7,2,2026-07
+MED020,Mupirocin Ointment,1,3,1,2026-08
+MED020,Mupirocin Ointment,2,13,2,2026-09
+MED020,Mupirocin Ointment,6,17,5,2026-10
+MED021,Clotrimazole Cream,1,3,1,2025-01
+MED021,Clotrimazole Cream,2,11,2,2025-02
+MED021,Clotrimazole Cream,2,9,2,2025-03
+MED021,Clotrimazole Cream,2,12,2,2025-04
+MED021,Clotrimazole Cream,1,1,1,2025-05
+MED021,Clotrimazole Cream,3,4,3,2025-06
+MED021,Clotrimazole Cream,3,9,3,2025-07
+MED021,Clotrimazole Cream,2,8,2,2025-08
+MED021,Clotrimazole Cream,2,6,2,2025-09
+MED021,Clotrimazole Cream,2,3,2,2025-10
+MED021,Clotrimazole Cream,2,11,1,2025-12
+MED021,Clotrimazole Cream,3,8,3,2026-01
+MED021,Clotrimazole Cream,2,8,2,2026-02
+MED021,Clotrimazole Cream,3,11,3,2026-03
+MED021,Clotrimazole Cream,2,10,2,2026-04
+MED021,Clotrimazole Cream,4,14,4,2026-05
+MED021,Clotrimazole Cream,3,8,3,2026-06
+MED021,Clotrimazole Cream,2,11,2,2026-07
+MED021,Clotrimazole Cream,4,11,3,2026-08
+MED021,Clotrimazole Cream,3,10,3,2026-09
+MED021,Clotrimazole Cream,6,25,5,2026-10
+MED022,Insulin Glargine,1,1,1,2025-01
+MED022,Insulin Glargine,2,9,2,2025-02
+MED022,Insulin Glargine,1,3,1,2025-03
+MED022,Insulin Glargine,2,10,2,2025-04
+MED022,Insulin Glargine,1,3,1,2025-06
+MED022,Insulin Glargine,2,14,2,2025-07
+MED022,Insulin Glargine,2,14,2,2025-08
+MED022,Insulin Glargine,1,2,1,2025-09
+MED022,Insulin Glargine,4,10,4,2025-10
+MED022,Insulin Glargine,2,7,2,2025-11
+MED022,Insulin Glargine,4,15,3,2025-12
+MED022,Insulin Glargine,5,16,5,2026-01
+MED022,Insulin Glargine,4,12,4,2026-02
+MED022,Insulin Glargine,2,9,2,2026-03
+MED022,Insulin Glargine,2,5,2,2026-04
+MED022,Insulin Glargine,2,5,2,2026-05
+MED022,Insulin Glargine,1,2,1,2026-06
+MED022,Insulin Glargine,4,17,4,2026-07
+MED022,Insulin Glargine,2,14,2,2026-08
+MED022,Insulin Glargine,3,12,3,2026-09
+MED022,Insulin Glargine,4,8,4,2026-10
+MED023,Losartan 50mg,2,13,2,2025-01
+MED023,Losartan 50mg,2,2,2,2025-02
+MED023,Losartan 50mg,3,13,3,2025-03
+MED023,Losartan 50mg,2,6,2,2025-04
+MED023,Losartan 50mg,3,4,3,2025-06
+MED023,Losartan 50mg,2,14,2,2025-07
+MED023,Losartan 50mg,4,14,4,2025-08
+MED023,Losartan 50mg,4,11,4,2025-09
+MED023,Losartan 50mg,9,32,8,2025-10
+MED023,Losartan 50mg,1,4,1,2025-11
+MED023,Losartan 50mg,6,31,6,2025-12
+MED023,Losartan 50mg,2,4,2,2026-01
+MED023,Losartan 50mg,1,1,1,2026-02
+MED023,Losartan 50mg,2,3,2,2026-03
+MED023,Losartan 50mg,5,27,4,2026-04
+MED023,Losartan 50mg,1,2,1,2026-05
+MED023,Losartan 50mg,2,2,2,2026-06
+MED023,Losartan 50mg,3,11,3,2026-07
+MED023,Losartan 50mg,2,7,2,2026-08
+MED023,Losartan 50mg,3,8,2,2026-09
+MED023,Losartan 50mg,3,9,2,2026-10
+MED024,Domperidone 10mg,2,18,2,2025-02
+MED024,Domperidone 10mg,4,11,4,2025-04
+MED024,Domperidone 10mg,1,2,1,2025-05
+MED024,Domperidone 10mg,3,7,3,2025-06
+MED024,Domperidone 10mg,1,1,1,2025-07
+MED024,Domperidone 10mg,3,22,3,2025-08
+MED024,Domperidone 10mg,2,6,2,2025-09
+MED024,Domperidone 10mg,3,5,3,2025-10
+MED024,Domperidone 10mg,1,6,1,2025-11
+MED024,Domperidone 10mg,2,15,2,2025-12
+MED024,Domperidone 10mg,3,15,3,2026-01
+MED024,Domperidone 10mg,2,10,2,2026-02
+MED024,Domperidone 10mg,1,1,1,2026-03
+MED024,Domperidone 10mg,1,6,1,2026-04
+MED024,Domperidone 10mg,2,3,2,2026-05
+MED024,Domperidone 10mg,1,4,1,2026-06
+MED024,Domperidone 10mg,2,5,2,2026-07
+MED024,Domperidone 10mg,2,9,2,2026-08
+MED024,Domperidone 10mg,5,15,5,2026-09
+MED025,Multivitamin Tablets,1,4,1,2025-01
+MED025,Multivitamin Tablets,3,6,3,2025-02
+MED025,Multivitamin Tablets,1,2,1,2025-03
+MED025,Multivitamin Tablets,3,6,3,2025-04
+MED025,Multivitamin Tablets,1,6,1,2025-05
+MED025,Multivitamin Tablets,1,1,1,2025-06
+MED025,Multivitamin Tablets,1,1,1,2025-07
+MED025,Multivitamin Tablets,4,13,4,2025-08
+MED025,Multivitamin Tablets,4,21,3,2025-10
+MED025,Multivitamin Tablets,3,13,3,2025-12
+MED025,Multivitamin Tablets,2,6,2,2026-01
+MED025,Multivitamin Tablets,1,2,1,2026-02
+MED025,Multivitamin Tablets,3,16,3,2026-03
+MED025,Multivitamin Tablets,3,11,3,2026-04
+MED025,Multivitamin Tablets,2,15,2,2026-05
+MED025,Multivitamin Tablets,4,24,4,2026-06
+MED025,Multivitamin Tablets,2,14,2,2026-07
+MED025,Multivitamin Tablets,1,6,1,2026-08
+MED025,Multivitamin Tablets,3,10,3,2026-09
+MED026,Montelukast 10mg,3,7,3,2025-01
+MED026,Montelukast 10mg,1,6,1,2025-02
+MED026,Montelukast 10mg,4,25,4,2025-03
+MED026,Montelukast 10mg,3,13,3,2025-04
+MED026,Montelukast 10mg,2,5,2,2025-05
+MED026,Montelukast 10mg,1,1,1,2025-06
+MED026,Montelukast 10mg,2,18,2,2025-07
+MED026,Montelukast 10mg,3,9,3,2025-10
+MED026,Montelukast 10mg,4,19,4,2025-11
+MED026,Montelukast 10mg,1,1,1,2025-12
+MED026,Montelukast 10mg,2,5,2,2026-01
+MED026,Montelukast 10mg,3,16,3,2026-02
+MED026,Montelukast 10mg,2,6,2,2026-03
+MED026,Montelukast 10mg,1,3,1,2026-04
+MED026,Montelukast 10mg,1,2,1,2026-05
+MED026,Montelukast 10mg,4,15,4,2026-06
+MED026,Montelukast 10mg,2,4,2,2026-07
+MED026,Montelukast 10mg,2,7,2,2026-08
+MED026,Montelukast 10mg,3,10,2,2026-09
+MED026,Montelukast 10mg,3,8,2,2026-10
+MED027,Diclofenac Gel,4,13,4,2025-03
+MED027,Diclofenac Gel,2,8,2,2025-04
+MED027,Diclofenac Gel,3,4,3,2025-05
+MED027,Diclofenac Gel,3,14,2,2025-06
+MED027,Diclofenac Gel,2,8,2,2025-08
+MED027,Diclofenac Gel,2,5,2,2025-09
+MED027,Diclofenac Gel,3,14,3,2025-10
+MED027,Diclofenac Gel,3,12,3,2025-11
+MED027,Diclofenac Gel,2,6,2,2025-12
+MED027,Diclofenac Gel,6,24,6,2026-02
+MED027,Diclofenac Gel,1,8,1,2026-03
+MED027,Diclofenac Gel,2,8,2,2026-05
+MED027,Diclofenac Gel,3,17,3,2026-06
+MED027,Diclofenac Gel,5,22,4,2026-07
+MED027,Diclofenac Gel,1,2,1,2026-08
+MED027,Diclofenac Gel,2,8,2,2026-09
+MED027,Diclofenac Gel,2,7,2,2026-10
+MED028,Cefixime 200mg,5,11,5,2025-01
+MED028,Cefixime 200mg,4,7,4,2025-03
+MED028,Cefixime 200mg,2,12,2,2025-04
+MED028,Cefixime 200mg,2,5,2,2025-05
+MED028,Cefixime 200mg,5,26,5,2025-06
+MED028,Cefixime 200mg,4,28,4,2025-07
+MED028,Cefixime 200mg,2,12,2,2025-08
+MED028,Cefixime 200mg,2,9,2,2025-09
+MED028,Cefixime 200mg,2,5,2,2025-10
+MED028,Cefixime 200mg,6,21,6,2025-11
+MED028,Cefixime 200mg,1,4,1,2025-12
+MED028,Cefixime 200mg,2,6,2,2026-02
+MED028,Cefixime 200mg,1,1,1,2026-03
+MED028,Cefixime 200mg,2,12,2,2026-04
+MED028,Cefixime 200mg,2,12,2,2026-05
+MED028,Cefixime 200mg,2,18,2,2026-06
+MED028,Cefixime 200mg,3,13,3,2026-07
+MED028,Cefixime 200mg,3,19,3,2026-08
+MED028,Cefixime 200mg,2,5,2,2026-09
+MED028,Cefixime 200mg,3,9,3,2026-10
+MED029,Fluconazole 150mg,1,5,1,2025-01
+MED029,Fluconazole 150mg,4,19,4,2025-02
+MED029,Fluconazole 150mg,2,11,2,2025-03
+MED029,Fluconazole 150mg,2,13,2,2025-04
+MED029,Fluconazole 150mg,1,2,1,2025-05
+MED029,Fluconazole 150mg,3,16,3,2025-06
+MED029,Fluconazole 150mg,2,11,2,2025-07
+MED029,Fluconazole 150mg,1,1,1,2025-08
+MED029,Fluconazole 150mg,3,18,3,2025-09
+MED029,Fluconazole 150mg,2,24,2,2025-10
+MED029,Fluconazole 150mg,1,4,1,2025-11
+MED029,Fluconazole 150mg,4,10,3,2025-12
+MED029,Fluconazole 150mg,4,20,4,2026-01
+MED029,Fluconazole 150mg,4,13,4,2026-02
+MED029,Fluconazole 150mg,4,16,4,2026-03
+MED029,Fluconazole 150mg,1,1,1,2026-05
+MED029,Fluconazole 150mg,3,16,3,2026-07
+MED029,Fluconazole 150mg,1,2,1,2026-08
+MED029,Fluconazole 150mg,3,20,3,2026-09
+MED029,Fluconazole 150mg,1,12,1,2026-10
+MED030,ORS Ready-to-Drink,1,1,1,2025-01
+MED030,ORS Ready-to-Drink,1,2,1,2025-02
+MED030,ORS Ready-to-Drink,3,12,3,2025-03
+MED030,ORS Ready-to-Drink,4,9,4,2025-04
+MED030,ORS Ready-to-Drink,1,6,1,2025-06
+MED030,ORS Ready-to-Drink,1,3,1,2025-08
+MED030,ORS Ready-to-Drink,1,1,1,2025-09
+MED030,ORS Ready-to-Drink,5,19,4,2025-10
+MED030,ORS Ready-to-Drink,5,15,4,2025-11
+MED030,ORS Ready-to-Drink,3,11,2,2025-12
+MED030,ORS Ready-to-Drink,1,3,1,2026-01
+MED030,ORS Ready-to-Drink,1,2,1,2026-02
+MED030,ORS Ready-to-Drink,3,20,3,2026-03
+MED030,ORS Ready-to-Drink,3,7,3,2026-04
+MED030,ORS Ready-to-Drink,2,10,2,2026-05
+MED030,ORS Ready-to-Drink,2,12,1,2026-06
+MED030,ORS Ready-to-Drink,2,6,2,2026-07
+MED030,ORS Ready-to-Drink,2,10,2,2026-08
+MED030,ORS Ready-to-Drink,2,6,2,2026-09
+MED030,ORS Ready-to-Drink,2,22,2,2026-10

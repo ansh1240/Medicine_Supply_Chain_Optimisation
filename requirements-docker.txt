@@ -1,0 +1,9 @@
+# Runtime dependencies used by the project notebooks and MySQL import.
+numpy==2.4.3
+pandas==3.0.1
+matplotlib==3.10.8
+seaborn==0.13.2
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+python-dotenv==1.2.3
+ipython==9.17.0

@@ -1,0 +1,89 @@
+Medicine_ID,Sale_Month,Medicine_Name,Monthly_Demand,Missing_Demand
+MED004,2025-01,Amoxicillin 500mg,17.0,False
+MED004,2025-02,Amoxicillin 500mg,1.0,False
+MED004,2025-03,Amoxicillin 500mg,11.0,False
+MED004,2025-04,Amoxicillin 500mg,3.0,False
+MED004,2025-05,Amoxicillin 500mg,12.0,False
+MED004,2025-06,Amoxicillin 500mg,10.0,False
+MED004,2025-07,Amoxicillin 500mg,15.0,False
+MED004,2025-08,Amoxicillin 500mg,4.0,False
+MED004,2025-09,Amoxicillin 500mg,9.0,False
+MED004,2025-10,Amoxicillin 500mg,7.0,False
+MED004,2025-11,Amoxicillin 500mg,19.0,False
+MED004,2025-12,Amoxicillin 500mg,14.0,False
+MED004,2026-01,Amoxicillin 500mg,3.0,False
+MED004,2026-02,Amoxicillin 500mg,17.0,False
+MED004,2026-03,Amoxicillin 500mg,8.0,False
+MED004,2026-04,Amoxicillin 500mg,14.0,False
+MED004,2026-05,Amoxicillin 500mg,15.0,False
+MED004,2026-06,Amoxicillin 500mg,24.0,False
+MED004,2026-07,Amoxicillin 500mg,1.0,False
+MED004,2026-08,Amoxicillin 500mg,4.0,False
+MED004,2026-09,Amoxicillin 500mg,9.0,False
+MED004,2026-10,Amoxicillin 500mg,14.0,False
+MED011,2025-01,Telmisartan 40mg,9.0,False
+MED011,2025-02,Telmisartan 40mg,8.0,False
+MED011,2025-03,Telmisartan 40mg,1.0,False
+MED011,2025-04,Telmisartan 40mg,8.0,False
+MED011,2025-05,Telmisartan 40mg,2.0,False
+MED011,2025-06,Telmisartan 40mg,32.0,False
+MED011,2025-07,Telmisartan 40mg,7.0,False
+MED011,2025-08,Telmisartan 40mg,6.0,False
+MED011,2025-09,Telmisartan 40mg,14.0,False
+MED011,2025-10,Telmisartan 40mg,12.0,False
+MED011,2025-11,Telmisartan 40mg,4.0,False
+MED011,2025-12,Telmisartan 40mg,15.0,False
+MED011,2026-01,Telmisartan 40mg,13.0,False
+MED011,2026-02,Telmisartan 40mg,3.0,False
+MED011,2026-03,Telmisartan 40mg,8.0,False
+MED011,2026-04,Telmisartan 40mg,24.0,False
+MED011,2026-05,Telmisartan 40mg,7.0,False
+MED011,2026-06,Telmisartan 40mg,13.0,False
+MED011,2026-07,Telmisartan 40mg,3.0,False
+MED011,2026-08,Telmisartan 40mg,22.0,False
+MED011,2026-09,Telmisartan 40mg,4.0,False
+MED011,2026-10,Telmisartan 40mg,20.0,False
+MED014,2025-01,Pantoprazole 40mg,6.0,False
+MED014,2025-02,Pantoprazole 40mg,3.0,False
+MED014,2025-03,Pantoprazole 40mg,7.0,False
+MED014,2025-04,Pantoprazole 40mg,15.0,False
+MED014,2025-05,Pantoprazole 40mg,6.0,False
+MED014,2025-06,Pantoprazole 40mg,8.0,False
+MED014,2025-07,Pantoprazole 40mg,12.0,False
+MED014,2025-08,Pantoprazole 40mg,20.0,False
+MED014,2025-09,Pantoprazole 40mg,7.0,False
+MED014,2025-10,Pantoprazole 40mg,13.0,False
+MED014,2025-11,Pantoprazole 40mg,12.0,False
+MED014,2025-12,Pantoprazole 40mg,5.0,False
+MED014,2026-01,Pantoprazole 40mg,2.0,False
+MED014,2026-02,Pantoprazole 40mg,18.0,False
+MED014,2026-03,Pantoprazole 40mg,8.0,False
+MED014,2026-04,Pantoprazole 40mg,2.0,False
+MED014,2026-05,Pantoprazole 40mg,11.0,False
+MED014,2026-06,Pantoprazole 40mg,3.0,False
+MED014,2026-07,Pantoprazole 40mg,38.0,False
+MED014,2026-08,Pantoprazole 40mg,5.0,False
+MED014,2026-09,Pantoprazole 40mg,21.0,False
+MED014,2026-10,Pantoprazole 40mg,10.0,False
+MED016,2025-01,Vitamin C 500mg,15.0,False
+MED016,2025-02,Vitamin C 500mg,20.0,False
+MED016,2025-03,Vitamin C 500mg,13.0,False
+MED016,2025-04,Vitamin C 500mg,17.0,False
+MED016,2025-05,Vitamin C 500mg,4.0,False
+MED016,2025-06,Vitamin C 500mg,2.0,False
+MED016,2025-07,Vitamin C 500mg,22.0,False
+MED016,2025-08,Vitamin C 500mg,9.0,False
+MED016,2025-09,Vitamin C 500mg,2.0,False
+MED016,2025-10,Vitamin C 500mg,31.0,False
+MED016,2025-11,Vitamin C 500mg,11.0,False
+MED016,2025-12,Vitamin C 500mg,9.0,False
+MED016,2026-01,Vitamin C 500mg,20.0,False
+MED016,2026-02,Vitamin C 500mg,3.0,False
+MED016,2026-03,Vitamin C 500mg,4.0,False
+MED016,2026-04,Vitamin C 500mg,3.0,False
+MED016,2026-05,Vitamin C 500mg,12.0,False
+MED016,2026-06,Vitamin C 500mg,11.0,False
+MED016,2026-07,Vitamin C 500mg,15.0,False
+MED016,2026-08,Vitamin C 500mg,11.0,False
+MED016,2026-09,Vitamin C 500mg,9.0,False
+MED016,2026-10,Vitamin C 500mg,3.0,False

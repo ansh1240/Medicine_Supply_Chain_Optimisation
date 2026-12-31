@@ -1,0 +1,5 @@
+Medicine_ID,Medicine_Name,Forecast_Period,Forecast_Demand,Selected_Model
+MED004,Amoxicillin 500mg,Next 30 Days (Approx.),11.75,Linear Regression
+MED011,Telmisartan 40mg,Next 30 Days (Approx.),13.48,Linear Regression
+MED014,Pantoprazole 40mg,Next 30 Days (Approx.),14.26,Linear Regression
+MED016,Vitamin C 500mg,Next 30 Days (Approx.),7.67,Baseline
