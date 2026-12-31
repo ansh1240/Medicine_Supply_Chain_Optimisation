@@ -1,14 +1,14 @@
-# 💊 Medicine Supply Chain Optimisation & Predictive Inventory Analytics
+#  Medicine Supply Chain Optimisation & Predictive Inventory Analytics
 
 An end-to-end Data Analytics project focused on improving medicine inventory management through demand forecasting, stock monitoring, and intelligent reorder recommendations.
 
-## 📌 Project Overview
+##  Project Overview
 
 Medicine inventory management requires balancing product availability with efficient stock levels. Poor demand planning can lead to medicine shortages, excess inventory, and inefficient purchasing decisions.
 
 This project uses Python, MySQL, and Power BI to analyse medicine sales, understand demand patterns, forecast future medicine demand, and generate smart reorder recommendations.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyse historical medicine sales and inventory data.
 - Identify medicine demand and sales trends.
@@ -17,7 +17,7 @@ This project uses Python, MySQL, and Power BI to analyse medicine sales, underst
 - Calculate recommended order quantities.
 - Present actionable insights through an interactive Power BI dashboard.
 
-## ⭐ Key Features
+##  Key Features
 
 ### 1. Medicine Demand Forecasting
 - Analyses historical monthly medicine demand.
@@ -34,21 +34,20 @@ This project uses Python, MySQL, and Power BI to analyse medicine sales, underst
 - Identifies medicines requiring reorder.
 - Calculates recommended order quantities.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Data processing and analytics |
-| Pandas & NumPy | Data cleaning and calculations |
-| Matplotlib & Seaborn | Data visualisation |
-| Jupyter Notebook | Analysis and model development |
-| MySQL | Database management and SQL analysis |
-| Power BI | Interactive dashboards |
-| Docker | Containerisation |
-| Pytest | Automated testing |
-| Git & GitHub | Version control |
+Technology 
+ Python - Data processing and analytics 
+ Pandas & NumPy - Data cleaning and calculations 
+ Matplotlib & Seaborn - Data visualisation 
+ Jupyter Notebook - Analysis and model development 
+ MySQL - Database management and SQL analysis 
+ Power BI - Interactive dashboards 
+ Docker - Containerisation 
+ Pytest - Automated testing 
+ Git & GitHub - Version control 
 
-## 🔄 Project Workflow
+## Project Workflow
 
 1. Dataset collection
 2. Data cleaning and preprocessing
@@ -60,7 +59,7 @@ This project uses Python, MySQL, and Power BI to analyse medicine sales, underst
 8. Docker configuration
 9. Automated testing and documentation
 
-## 🧠 Forecasting Methodology
+##  Forecasting Methodology
 
 The forecasting workflow compares:
 
@@ -75,7 +74,7 @@ The evaluation compares Mean Absolute Error (MAE). The selected model is used fo
 
 The current dataset has limited forecasting coverage, so historical-average fallback is used for the remaining medicines in reorder calculations.
 
-## 📦 Smart Reorder Methodology
+##  Smart Reorder Methodology
 
 The reorder recommendation logic uses the following assumptions:
 
@@ -107,7 +106,7 @@ Maximum of zero and (Target Stock − Current Stock), rounded up.
 
 A medicine is marked as requiring reorder when its recorded stock is less than or equal to its reorder point.
 
-## 📊 Power BI Dashboard
+##  Power BI Dashboard
 
 The project contains three interactive dashboard pages.
 
@@ -139,7 +138,7 @@ The project contains three interactive dashboard pages.
 - Recommended Order Quantity by Medicine
 - Detailed Reorder Recommendations
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```text
 Medicine-Supply-Chain-Optimisation/
@@ -174,7 +173,7 @@ Medicine-Supply-Chain-Optimisation/
 └── README.md
 ```
 
-## 🧪 Automated Testing
+##  Automated Testing
 
 Automated tests are implemented using Pytest.
 
@@ -192,7 +191,7 @@ The tests validate:
 - Reorder data structure and values
 - Reorder status validity
 
-## 🐳 Docker
+##  Docker
 
 Docker is used to configure the application and MySQL database environment.
 
@@ -216,7 +215,7 @@ docker compose down
 
 Refer to the Docker configuration files for the actual application and database setup.
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -249,7 +248,7 @@ Create your local `.env` file using `.env.example` and enter your own database c
 
 Never upload the real `.env` file to GitHub.
 
-## ⚠️ Project Limitations
+##  Project Limitations
 
 - Forecasting history is limited to 22 monthly periods.
 - Only four medicines have sufficient monthly coverage for the evaluated forecasting models.
@@ -259,20 +258,7 @@ Never upload the real `.env` file to GitHub.
 - Supplier lead time and safety buffer are assumptions rather than verified supplier-specific values.
 - The forecasting and reorder workflow is a portfolio project and has not been validated for real pharmacy operations.
 
-## 🚀 Future Improvements
-
-- Improve forecasting using longer historical datasets.
-- Incorporate actual supplier lead times.
-- Connect to live inventory data.
-- Add automated inventory alerts.
-- Evaluate additional forecasting models with more historical data.
-
-## 👨‍💻 Author
-
-**Ansh Gupta**
-
-Aspiring Data Analyst | Python | SQL | Power BI | Data Analytics
-
+ 
 ## 📄 License
 
 This project is intended for educational and portfolio demonstration purposes.
